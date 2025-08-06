@@ -8,6 +8,11 @@ export default defineNuxtConfig({
         usePolling: true,
         interval: 1000,
       },
+      hmr: {
+        protocol: 'ws',
+        host: process.env.HMR_HOST || 'localhost',
+        port: 3000
+      }
     },
   },
 })
